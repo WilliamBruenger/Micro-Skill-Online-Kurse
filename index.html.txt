@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuickSkill — Micro-Kurse für Berufstätige</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>QuickSkill</h1>
+      <nav>
+        <a href="#courses">Kurse</a>
+        <a href="#pricing">Preise</a>
+        <a href="#faq">FAQ</a>
+        <a href="#agb">AGB</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Präsentiere dich besser — lerne Skills in 1–5 Stunden</h2>
+        <p>Konkrete Micro-Kurse mit Vorlagen, Videos & Übungen. Sofortiger Zugriff nach Zahlung.</p>
+        <a class="btn primary" id="buy-oneclick">Jetzt Zugang (Einmal)</a>
+        <a class="btn" id="subscribe">Monatliches Abo</a>
+      </div>
+    </section>
+
+    <section id="courses" class="container cards">
+      <article class="card">
+        <h3>LinkedIn-Profil Booster</h3>
+        <p>Optimierung + 5 Vorlagen — Ergebnis in 2 Stunden.</p>
+        <p class="price">€29</p>
+        <button class="btn buy" data-product="linkedin" data-price="29">Kaufen</button>
+      </article>
+
+      <article class="card">
+        <h3>Excel: Power Formeln</h3>
+        <p>Praktische Formeln, Dashboard-Tricks — 3 Stunden</p>
+        <p class="price">€39</p>
+        <button class="btn buy" data-product="excel" data-price="39">Kaufen</button>
+      </article>
+
+      <article class="card">
+        <h3>Präsentationen, die überzeugen</h3>
+        <p>Storytelling + Slide-Templates — 2 Stunden</p>
+        <p class="price">€19</p>
+        <button class="btn buy" data-product="ppt" data-price="19">Kaufen</button>
+      </article>
+    </section>
+
+    <section id="pricing" class="container">
+      <h2>Preise</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Einmalkauf</h3>
+          <p>Zugang zu einem Kurs deiner Wahl.</p>
+        </div>
+        <div class="pricing-card">
+          <h3>Bibliothek-Abo</h3>
+          <p>Alle Kurse + neue Inhalte — <strong>€19/Monat</strong></p>
+          <!-- PayPal Abonnement-Form -->
+          <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" class="paypal-form">
+            <input type="hidden" name="cmd" value="_xclick-subscriptions">
+            <input type="hidden" name="business" value="william.bruenger@gmail.com">
+            <input type="hidden" name="item_name" value="QuickSkill Bibliothek Abo">
+            <input type="hidden" name="a3" value="19.00">
+            <input type="hidden" name="p3" value="1">
+            <input type="hidden" name="t3" value="M">
+            <input type="hidden" name="src" value="1">
+            <input type="hidden" name="sra" value="1">
+            <input type="hidden" name="currency_code" value="EUR">
+            <input type="hidden" name="return" value="https://yourdomain.com/thankyou.html">
+            <input type="hidden" name="cancel_return" value="https://yourdomain.com/cancel.html">
+            <button type="submit" class="btn">Abo starten (€19/Monat)</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="container">
+      <h2>FAQ</h2>
+      <details><summary>Wie erhalte ich Zugang nach Zahlung?</summary>
+        <p>Nach erfolgreicher Zahlung wirst du auf unsere Dankeseite weitergeleitet und erhältst per Mail einen persönlichen Zugriffscode.</p>
+      </details>
+    </section>
+
+    <section id="agb" class="container">
+      <h2>AGB & Datenschutz (Auszug)</h2>
+      <p>Bitte lese die vollständigen AGB & Datenschutzerklärung, die du beim Kauf bestätigen musst.</p>
+      <a href="agb.html" class="btn">Vollständige AGB anzeigen</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© QuickSkill — Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3 id="modalTitle">Kurs kaufen</h3>
+      <p id="modalDesc">Du wirst zu PayPal weitergeleitet.</p>
+
+      <!-- Einfache PayPal Einmalzahlung als Formular -->
+      <form id="paypalOneClick" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="william.bruenger@gmail.com">
+        <input type="hidden" name="item_name" id="item_name" value="">
+        <input type="hidden" name="amount" id="item_amount" value="">
+        <input type="hidden" name="currency_code" value="EUR">
+        <input type="hidden" name="return" value="https://yourdomain.com/thankyou.html">
+        <input type="hidden" name="cancel_return" value="https://yourdomain.com/cancel.html">
+        <button type="submit" class="btn primary">Jetzt mit PayPal bezahlen</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
